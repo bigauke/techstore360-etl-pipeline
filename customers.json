@@ -1,0 +1,93 @@
+{
+  "customers": [
+    {
+      "customer_id": "C001",
+      "name": "Ana Beatriz Souza",
+      "email": "ana.souza@email.com",
+      "signup_date": "2023-02-14",
+      "address": {
+        "city": "Campinas",
+        "state": "SP",
+        "country": "Brasil"
+      },
+      "loyalty_program": true,
+      "orders": [
+        "O1001",
+        "O1004"
+      ]
+    },
+    {
+      "customer_id": "C002",
+      "name": "Carlos Eduardo Lima",
+      "email": "carlos.lima@email.com",
+      "signup_date": "2023-05-30",
+      "address": {
+        "city": "Belo Horizonte",
+        "state": "MG",
+        "country": "Brasil"
+      },
+      "loyalty_program": false,
+      "orders": [
+        "O1002"
+      ]
+    },
+    {
+      "customer_id": "C003",
+      "name": "Fernanda Alves",
+      "email": "fernanda.alves@email.com",
+      "signup_date": "2024-01-09",
+      "address": {
+        "city": "Porto Alegre",
+        "state": "RS",
+        "country": "Brasil"
+      },
+      "loyalty_program": true,
+      "orders": [
+        "O1003",
+        "O1005",
+        "O1006"
+      ]
+    },
+    {
+      "customer_id": "C004",
+      "name": "Rafael Nogueira",
+      "email": "rafael.nogueira@email.com",
+      "signup_date": "2024-03-22",
+      "address": {
+        "city": "Curitiba",
+        "state": "PR",
+        "country": "Brasil"
+      },
+      "loyalty_program": false,
+      "orders": []
+    },
+    {
+      "customer_id": "C005",
+      "name": "Juliana Martins",
+      "email": "juliana.martins@email.com",
+      "signup_date": "2022-11-01",
+      "address": {
+        "city": "Recife",
+        "state": "PE",
+        "country": "Brasil"
+      },
+      "loyalty_program": true,
+      "orders": [
+        "O1007"
+      ]
+    },
+    {
+      "customer_id": "C001",
+      "name": "Ana Beatriz Souza",
+      "email": "ana.souza@email.com",
+      "signup_date": "2024-07-19",
+      "address": {
+        "city": "Campinas",
+        "state": "SP",
+        "country": "Brasil"
+      },
+      "loyalty_program": true,
+      "orders": []
+    }
+  ]
+}

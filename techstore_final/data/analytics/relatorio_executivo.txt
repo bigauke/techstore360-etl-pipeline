@@ -1,0 +1,15 @@
+=======================================================
+ RELATÓRIO EXECUTIVO — TECHSTORE 360 (PROJETO FINAL)
+ Gerado em: 2026-08-20 11:31:07
+=======================================================
+Total de pedidos processados: 9
+Pedidos com devolução/estorno: 4
+-------------------------------------------------------
+Faturamento bruto total:       R$ 12,676.60
+Valor total reembolsado:       R$ 6,948.40
+Faturamento líquido real:      R$ 5,728.20
+-------------------------------------------------------
+Ticket médio bruto:            R$ 1,584.57
+Ticket médio líquido:          R$ 716.02
+Categoria líder em vendas:     Eletrônicos
+=======================================================

@@ -1,0 +1,7 @@
+devolucao_id,order_id,motivo,valor_reembolso,data_devolucao
+D001,O2003,Produto com defeito,1899.0,2024-06-12
+D002,O2006,Arrependimento,269.7,2024-06-15
+D003,O9999,Produto com defeito,89.9,2024-06-16
+D004,O2008,Não informado,,2024-06-18
+D005,O2002,Arrependimento,179.8,2024-06-19
+D006,O2001,Produto errado enviado,-4599.9,2024-06-20

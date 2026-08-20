@@ -1,0 +1,14 @@
+{
+  "paths": {
+    "raw": "techstore_final/data/raw",
+    "trusted": "techstore_final/data/trusted",
+    "analytics": "techstore_final/data/analytics"
+  },
+  "load": {
+    "formato_saida": "parquet"
+  },
+  "regras_negocio": {
+    "colunas_obrigatorias_orders": ["order_id", "customer_id", "product_id"],
+    "colunas_obrigatorias_devolucoes": ["devolucao_id", "order_id", "valor_reembolso"]
+  }
+}

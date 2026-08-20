@@ -1,0 +1,11 @@
+order_id,customer_id,product_id,quantity,unit_price,order_date,status,discount_pct,shipping_city
+O2001,C001,P001,1,R$ 4599.90,2024-06-02,entregue,,Campinas
+O2002,C002,P002,2,R$ 89.90,03/06/2024,Entregue,10,Belo Horizonte
+O2003,C003,P004,1,R$ 1899.00,2024-06-05,em transporte,,
+O2004,C001,P003,1,R$ 349.50,2024-06-07,ENTREGUE,5,Campinas
+O2005,,P005,1,R$ 1299.99,2024-06-08,pendente,,Curitiba
+O2006,C003,P002,3,R$ 89.90,2024-06-09,Entregue,,Porto Alegre
+O2007,C005,P006,1,R$ 599.00,2024-06-10,cancelado,,Recife
+O2008,C002,P002,2,R$ 89.90,2024-06-10,entregue,10,Belo Horizonte
+O2009,C004,P008,2,indisponível,2024-06-11,pendente,,Curitiba
+O2010,C005,P001,1,R$ 4599.90,2024-06-12,em transporte,15,Recife
