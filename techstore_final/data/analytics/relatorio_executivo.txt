@@ -1,6 +1,6 @@
 =======================================================
  RELATÓRIO EXECUTIVO — TECHSTORE 360 (PROJETO FINAL)
- Gerado em: 2026-08-20 11:31:07
+ Gerado em: 2026-08-20 15:51:20
 =======================================================
 Total de pedidos processados: 9
 Pedidos com devolução/estorno: 4
